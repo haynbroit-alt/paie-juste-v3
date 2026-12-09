@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Méthode, sources officielles et tests du calcul de paie | Paie Juste</title>
+<meta name="description" content="Les règles de calcul de Paie Juste avec leur source officielle (Urssaf, service-public.gouv.fr, Code du travail), leurs limites et la méthode de test.">
+<link rel="canonical" href="https://paie-juste.pages.dev/methode">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0b1b3a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Paie Juste">
+<meta property="og:title" content="Méthode, sources officielles et tests du calcul de paie | Paie Juste">
+<meta property="og:description" content="Les règles de calcul de Paie Juste avec leur source officielle (Urssaf, service-public.gouv.fr, Code du travail), leurs limites et la méthode de test.">
+<meta property="og:url" content="https://paie-juste.pages.dev/methode">
+<meta property="og:image" content="https://paie-juste.pages.dev/icons/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Paie Juste : vérificateur gratuit de fiche de paie, barèmes officiels 2026">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Méthode, sources officielles et tests du calcul de paie | Paie Juste">
+<meta name="twitter:description" content="Les règles de calcul de Paie Juste avec leur source officielle (Urssaf, service-public.gouv.fr, Code du travail), leurs limites et la méthode de test.">
+<meta name="twitter:image" content="https://paie-juste.pages.dev/icons/og-image.png">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Paie Juste",
+      "item": "https://paie-juste.pages.dev/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Méthode et sources",
+      "item": "https://paie-juste.pages.dev/methode"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Paie Juste, accueil"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Paie Juste</span></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="/app">Mon espace</a>
+      <a href="/">Vérifier</a>
+      <a href="/verifier-sa-fiche-de-paie">Guide</a>
+      <a href="/methode" aria-current="page">Méthode et sources</a>
+    </nav>
+  </div>
+</header>
+<main id="contenu"><div class="wrap"><article class="prose">
+<p class="crumbs"><a href="/">Paie Juste</a> › Méthode et sources</p>
+<h1>Méthode, sources officielles et tests</h1>
+<p class="meta">Barèmes vérifiés sur les sites officiels le 5 décembre 2026 · Période couverte : janvier 2025 à décembre 2026 · Version 2.0</p>
+<p>Paie Juste calcule un <strong>minimum légal estimé</strong>. Cette page liste chaque règle codée, sa source, ce qui n'est pas géré et la façon dont le calcul est testé.</p>
+
+<h2>Règles codées et sources</h2>
+<div class="table-scroll"><table><thead><tr><th>Règle</th><th>Valeur retenue</th><th>Source</th></tr></thead><tbody>
+<tr><td>SMIC horaire brut 2026</td><td>12,02 € (1er janv.), 12,31 € (1er juin), 12,51 € (1er déc.)</td><td><a href="https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/montant-smic.html" rel="noopener">Urssaf, montant du Smic ; arrêté du 22 mai 2026 ; décret n° 2026-1082 du 25 novembre 2026</a></td></tr>
+<tr><td>SMIC horaire brut 2025</td><td>11,88 €</td><td><a href="https://boss.gouv.fr/portail/accueil/table-des-parametres/donnees-generales.html" rel="noopener">Urssaf ; BOSS, table des paramètres</a></td></tr>
+<tr><td>Plafond mensuel de la Sécurité sociale</td><td>4 005 € (2026) ; 3 925 € (2025)</td><td><a href="https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/plafonds-securite-sociale.html" rel="noopener">Urssaf, plafonds de la Sécurité sociale</a></td></tr>
+<tr><td>Vieillesse plafonnée / déplafonnée</td><td>6,90 % jusqu'au plafond / 0,40 % sur tout le salaire</td><td><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2302" rel="noopener">service-public.gouv.fr F2302 ; Urssaf</a></td></tr>
+<tr><td>Agirc-Arrco, CEG, CET</td><td>T1 3,15 % + 0,86 % ; T2 (jusqu'à 8 plafonds) 8,64 % + 1,08 % ; CET 0,14 % au-delà du plafond</td><td><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2302" rel="noopener">service-public.gouv.fr F2302</a></td></tr>
+<tr><td>CSG et CRDS</td><td>9,2 % (dont 2,4 % non déductible) et 0,5 % sur 98,25 % du brut jusqu'à 4 plafonds, 100 % au-delà</td><td><a href="https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-secteur-prive.html" rel="noopener">service-public.gouv.fr F2302 ; Urssaf</a></td></tr>
+<tr><td>APEC (cadres)</td><td>0,024 % jusqu'à 4 plafonds</td><td><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2302" rel="noopener">service-public.gouv.fr F2302</a></td></tr>
+<tr><td>Alsace-Moselle</td><td>1,30 % sur tout le salaire</td><td><a href="https://www.urssaf.fr/accueil/employeur/cotisations/liste-cotisations/maladie-maternite-invalidite.html" rel="noopener">Urssaf ; Régime local d'assurance maladie</a></td></tr>
+<tr><td>Heures supplémentaires</td><td>+25 % de la 36e à la 43e heure, +50 % ensuite (à défaut d'accord)</td><td><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2391" rel="noopener">Code du travail L3121-36 ; service-public.gouv.fr F2391</a></td></tr>
+<tr><td>Réduction de cotisations sur heures sup</td><td>11,31 % de la rémunération des heures supplémentaires</td><td><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2391" rel="noopener">service-public.gouv.fr F2391</a></td></tr>
+<tr><td>Heures complémentaires</td><td>+10 % jusqu'à 1/10 du contrat, +25 % au-delà (jusqu'à 1/3 si accord de branche étendu)</td><td><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2391" rel="noopener">Code du travail L3123-29 ; F2391</a></td></tr>
+<tr><td>Indemnité de fin de CDD</td><td>10 % du brut total (6 % possible par accord)</td><td><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F40" rel="noopener">L1243-8 ; service-public.gouv.fr F40</a></td></tr>
+<tr><td>Indemnité de fin de mission d'intérim</td><td>10 % du brut total</td><td><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F11215" rel="noopener">L1251-32 ; service-public.gouv.fr F11215</a></td></tr>
+<tr><td>Congés payés en fin de CDD / mission</td><td>10 % de (brut + indemnité de fin)</td><td><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F24661" rel="noopener">service-public.gouv.fr F24661 ; L1251-19</a></td></tr>
+</tbody></table></div>
+
+<h2>Intérim : calcul mission par mission (Mon espace)</h2>
+<p>Dans « Mon espace », chaque ligne de vos fiches est lue sur le téléphone (aucune IA pour les PDF avec texte) et regroupée par <strong>mission</strong> (numéro de contrat, agence, client). Une mission qui s'étend sur plusieurs fiches ou plusieurs mois est additionnée ; deux missions le même mois restent séparées.</p>
+<ul>
+<li><strong>Chaque ligne</strong> : heures × taux écrit sur la ligne. Le taux peut différer d'une mission à l'autre et changer en cours de mission : ce n'est jamais une anomalie en soi, aucune moyenne n'est utilisée.</li>
+<li><strong>Heures supplémentaires</strong> : comparées au taux normal de la même mission, +25 % ou +50 % (<a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2391" rel="noopener">L3121-36</a>) ; en dessous de +10 % c'est sûr, entre +10 % et +25 % c'est « à vérifier » (un accord de branche peut prévoir moins, L3121-33). Nuit, dimanche et jour férié : seul le calcul heures × taux est refait, la majoration dépend de la convention.</li>
+<li><strong>Indemnité de fin de mission</strong> : 10 % de la rémunération totale brute de la mission (<a href="https://code.travail.gouv.fr/code-du-travail/l1251-32" rel="noopener">L1251-32</a>), sauf exceptions (<a href="https://code.travail.gouv.fr/code-du-travail/l1251-33" rel="noopener">L1251-33</a> : CDI à la suite, rupture à l'initiative du salarié, faute grave, force majeure, saisonnier si un accord le prévoit, contrat de vacances scolaires). Absente et sans exception visible sur la fiche : 🟠 avec la question « la mission est-elle terminée ? » ; payée trop bas : 🔴 si le calcul est sûr.</li>
+<li><strong>Congés payés</strong> : 10 % de la rémunération totale brute, indemnité de fin de mission comprise (<a href="https://code.travail.gouv.fr/code-du-travail/l1251-19" rel="noopener">L1251-19</a>). CDI intérimaire : ni l'une ni l'autre (<a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34803" rel="noopener">L1251-58-4</a>).</li>
+<li><strong>🔴 / 🟠</strong> : un écart n'est 🔴 que s'il est sûr et supérieur à 3 € (tolérance d'arrondi) ; sinon 🟠 avec l'information qui manque. Le montant en tête de page ne compte que les 🔴.</li>
+<li><strong>Ticket de caisse</strong> : chaque fiche est aussi montrée comme un ticket (une ligne par rubrique, en mots simples : quantité × prix = montant, puis « ce qu'on vous retire », puis le net à payer). Les totaux sont ceux imprimés sur la fiche. Une puce ✓, 🟠 ou 🔴 indique si le recalcul (heures × taux, 10 % de fin de mission, 10 % de congés payés) colle. Aucune IA.</li>
+</ul>
+
+<h2>Méthode de calcul</h2>
+<ol>
+<li>Les heures de chaque semaine civile sont réparties en tranches : normales, heures complémentaires (+10 % puis +25 %) si le contrat est inférieur à 35 h, heures supplémentaires (+25 % jusqu'à 43 h, puis +50 %).</li>
+<li>Pour un salaire mensualisé, le taux horaire est déduit du salaire : mensuel ÷ (heures contractuelles pondérées par leurs majorations × 52 ÷ 12). Les heures au-delà du contrat sont payées en plus.</li>
+<li>Brut = base + heures complémentaires + heures supplémentaires + primes soumises. En CDD et en intérim, l'indemnité de fin s'ajoute (10 % du brut), puis les congés payés (10 % de brut + indemnité de fin).</li>
+<li>Chaque cotisation est calculée sur son assiette (plafonds de 1, 4 et 8 fois le plafond mensuel) et arrondie au centime (demi supérieur), ligne par ligne.</li>
+<li>Net avant impôt = brut − cotisations. Net à payer = net avant impôt − prélèvement à la source + frais.</li>
+</ol>
+
+<h2>Tests automatisés</h2>
+<ul>
+<li><strong>Référence indépendante</strong> : un second programme, écrit en Python à partir des textes officiels (fractions exactes), calcule 1 512 cas, dont des cas limites (zéro heure, très hauts salaires, temps partiel, CDD, intérim, Alsace-Moselle). Le moteur du site doit retrouver chaque montant <strong>au centime</strong>.</li>
+<li><strong>Valeurs publiées par les autorités</strong> : SMIC net de 1 477,93 € (ministère du Travail), exemple officiel de congés payés de CDD de 2 013 € (service-public.gouv.fr F24661), SMIC horaire de chaque période.</li>
+<li><strong>Navigateur</strong> : parcours complet dans un vrai navigateur (ordinateur et mobile), saisies invalides, absence de toute requête sortante, en-têtes de sécurité, liens.</li>
+</ul>
+
+<h2 id="espace">Mon espace : les règles contrôlées et leurs sources</h2>
+<p>Liens ouverts et relus le 5 décembre 2026. « À vérifier » signale une règle qui dépend d'un accord, d'une convention ou de votre contrat : l'outil la signale sans l'ajouter au total sûr.</p>
+<ul>
+<li>SMIC horaire brut : 11,88 € (2025), 12,02 € (janv. 2026), 12,31 € (juin 2026), 12,51 € (déc. 2026, chiffre de Service Public vérifié le 1er décembre 2026). Code du travail L3231-2. <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2300" rel="noopener">Source</a></li>
+<li>Heures supplémentaires : +25 % pour les 8 premières heures au-delà de 35 h par semaine, +50 % ensuite (Code du travail L3121-36). Un accord d'entreprise ou de branche peut prévoir un autre taux, jamais moins de 10 % (L3121-33) : à vérifier. <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2391" rel="noopener">Source</a></li>
+<li>Heures complémentaires (temps partiel) : +10 % dans la limite du dixième de la durée du contrat, +25 % au-delà (Code du travail L3123-29 ; un accord peut fixer un autre taux, au moins 10 %, L3123-21). <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2391" rel="noopener">Source</a></li>
+<li>Intérim : indemnité de fin de mission de 10 % de la rémunération totale brute (L1251-32), sauf exceptions (embauche en CDI par l'entreprise cliente à la suite, mission saisonnière… L1251-33) et indemnité de congés payés de 10 % calculée en ajoutant cette indemnité (L1251-19). <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F11215" rel="noopener">Source</a></li>
+<li>CDD : prime de précarité de 10 % de la rémunération totale brute (L1243-8), sauf exceptions (CDD saisonnier ou d'usage, embauche en CDI à la suite, refus d'un CDI… L1243-10) ; indemnité de congés payés de 10 % calculée en ajoutant la prime (L1242-16 ; exemple officiel de Service Public : (18 300 + 1 830) / 10 = 2 013 €). <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F40" rel="noopener">Source</a></li>
+<li>Indemnité de fin de mission : 10 % de la rémunération totale brute due au salarié, versée avec le dernier salaire de la mission (Code du travail L1251-32). Elle n'est pas due en cas de CDI à la suite chez l'entreprise cliente, de rupture anticipée à l'initiative du salarié, de faute grave ou de force majeure, de contrat saisonnier si un accord le prévoit, ni de contrat conclu avec un jeune pendant ses vacances scolaires ou universitaires (L1251-33, Service Public F11215). <a href="https://code.travail.gouv.fr/code-du-travail/l1251-32" rel="noopener">Source</a></li>
+<li>Congés payés de l'intérimaire : indemnité compensatrice égale à au moins 1/10 de la rémunération totale brute de la mission, indemnité de fin de mission comprise, versée à la fin de la mission (Code du travail L1251-19 ; exemple officiel de Service Public : (1 500 + 150) / 10 = 165 €). <a href="https://code.travail.gouv.fr/code-du-travail/l1251-19" rel="noopener">Source</a></li>
+<li>CDI intérimaire : pas d'indemnité de fin de mission ni d'indemnité compensatrice de congés payés de fin de mission (Code du travail L1251-58-4, qui écarte L1251-19, L1251-32 et L1251-33). Les congés se prennent comme dans un CDI. <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34803" rel="noopener">Source</a></li>
+<li>L'indemnité de fin de mission n'est pas due pour un complément de formation professionnelle dispensé par l'entreprise utilisatrice à l'issue de la mission (Service Public F11215). Si la mission se poursuit, l'indemnité est versée à la fin de la mission. <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F11215" rel="noopener">Source</a></li>
+<li>Heures supplémentaires : +25 % pour les 8 premières heures au-delà de 35 h par semaine, +50 % ensuite (L3121-36). Un accord de branche ou d'entreprise peut prévoir une majoration plus basse, jamais moins de 10 % (L3121-33) : sous 10 % c'est sûr, entre 10 % et 25 % c'est à vérifier. <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2391" rel="noopener">Source</a></li>
+<li>Le taux horaire peut différer d'une mission à l'autre et changer pendant une même mission (nouveau taux à une date, plusieurs taux sur une fiche). Chaque ligne est calculée avec SON taux écrit ; un changement de taux n'est jamais une anomalie en soi. <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F11215" rel="noopener">Source</a></li>
+<li>Le contrat signé s'impose à l'employeur : taux horaire et durée de travail écrits (Code civil art. 1103 ; mensualisation, Code du travail L3242-1). <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1906" rel="noopener">Source</a></li>
+<li>Cotisations salariales estimées d'après les taux officiels 2025-2026 ; une retenue bien plus élevée mérite une explication. <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2302" rel="noopener">Source</a></li>
+<li>L'employeur remet un bulletin de paie à chaque paie (Code du travail L3243-2). <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F559" rel="noopener">Source</a></li>
+<li>Un salaire impayé se réclame pendant 3 ans à partir du jour où il aurait dû être payé (Code du travail L3245-1). <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2360" rel="noopener">Source</a></li>
+<li>Heures sup : le salarié présente des éléments suffisamment précis (un relevé tenu au jour le jour) et l'employeur doit y répondre (Code du travail L3171-4 ; Cour de cassation, chambre sociale, 18 mars 2020, n° 18-10.919). <a href="https://www.courdecassation.fr/recherche-judilibre?search_api_fulltext=18-10.919" rel="noopener">Source</a></li>
+<li>Travail de nuit : sans accord collectif, entre 21 h et 6 h (Code du travail L3122-20) ; un accord peut fixer une autre plage de 9 h comprenant minuit – 5 h (L3122-2, L3122-15). Contreparties (repos, parfois majoration) fixées par accord ou convention (L3122-8) : à vérifier. <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2212" rel="noopener">Source</a></li>
+<li>Dimanche : le repos est donné le dimanche en principe (L3132-3). La loi n'impose pas toujours une majoration : elle dépend de la dérogation, de la convention ou du contrat : à vérifier. <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F13887" rel="noopener">Source</a></li>
+<li>Indemnité compensatrice de congés payés : 1/10e de la rémunération brute, prime de fin de contrat comprise (CDD : L1242-16 ; Service Public, exemple officiel : (18 300 + 1 830) / 10 = 2 013 €). <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F24661" rel="noopener">Source</a></li>
+<li>Les minima et primes de votre convention collective ne sont pas contrôlés ici : à vérifier sur le site officiel du Code du travail numérique. <a href="https://code.travail.gouv.fr/outils/convention-collective" rel="noopener">Source</a></li>
+</ul>
+<p>Hypothèses : la semaine va du lundi au dimanche ; une semaine compte dans le mois où elle se termine ; le compteur d'heures sup suppose 35 h par semaine (ou les heures de votre contrat).</p>
+<h2>Ce que le calculateur ne fait pas</h2>
+<ul>
+<li>Il ne connaît pas votre <strong>convention collective</strong> ni vos accords d'entreprise, qui peuvent prévoir des taux, des primes ou des seuils différents.</li>
+<li>Pas de forfait jours, apprentis, salariés de moins de 18 ans, Mayotte, régimes spéciaux, taux de cotisation réduits, avantages en nature détaillés, jours fériés, travail de nuit, de dimanche, absences et maladie (la mensualisation est supposée complète).</li>
+<li>La CSG est calculée sur le seul salaire brut saisi : les contributions patronales de prévoyance et de mutuelle, qui entrent dans l'assiette réelle, ne sont pas connues.</li>
+<li>L'exonération d'impôt des heures supplémentaires est une <strong>approximation</strong> ; l'employeur l'applique réellement via la déclaration sociale nominative.</li>
+<li>Les barèmes 2025 reprennent les taux salariaux 2026 (inchangés) avec le plafond et le SMIC de 2025. Les barèmes de 2027 ne sont pas inclus.</li>
+</ul>
+
+<h2>Signaler une erreur</h2>
+<p>Une valeur vous semble fausse ? Ouvrez un signalement sur le <a href="https://github.com/haynbroit-alt/Paie-juste/issues" rel="noopener">dépôt public du projet</a> en citant la source officielle. Les taux changent chaque 1er janvier, parfois en cours d'année (le SMIC a changé deux fois en 2026) : l'outil refuse les mois non couverts plutôt que d'afficher un montant faux.</p>
+<p class="note"><strong>Avertissement.</strong> Résultat indicatif, sans valeur de bulletin de paie ni de conseil juridique.</p>
+</article></div></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-links">
+      <a href="/">Vérificateur</a><a href="/verifier-sa-fiche-de-paie">Guide : vérifier sa fiche de paie</a><a href="/methode">Méthode, sources et tests</a><a href="/confidentialite">Confidentialité et mentions légales</a><a href="https://github.com/haynbroit-alt/Paie-juste" rel="noopener">Code source (MIT)</a>
+    </div>
+    <p><strong>Paie Juste</strong> fournit une <strong>estimation</strong> fondée sur les barèmes officiels 2025 et 2026. Ce n'est ni un bulletin de paie, ni un conseil juridique. Une convention collective ou un accord d'entreprise peut prévoir plus favorable.</p>
+    <p>Vos saisies restent dans votre navigateur : elles ne sont ni envoyées, ni enregistrées. Édité par NOVARYS (SIRET 132 896 812 00014).</p>
+  </div>
+</footer>
+</body>
+</html>
