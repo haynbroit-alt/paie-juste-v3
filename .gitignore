@@ -1,0 +1,10 @@
+node_modules/
+# fiches de paie réelles : jamais dans le dépôt
+*.pdf
+!tests/**/fichiers/*.pdf
+!tests/fixtures/*.pdf
+prive/
+deploy/
+tests/__pycache__/
+# clés de comptes de test (PJ1-…) : jamais publiées
+tests/comptes/etat/
