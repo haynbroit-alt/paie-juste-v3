@@ -1,0 +1,51 @@
+{
+ "photos": 8,
+ "lues_ia": 8,
+ "en_attente": 0,
+ "appels": 8,
+ "statuts": [
+  200,
+  200,
+  200,
+  200,
+  200,
+  200,
+  200,
+  200
+ ],
+ "modeles": [
+  "@cf/qwen/qwen3.8-27b"
+ ],
+ "neurones_par_reponses": 0,
+ "neurones_compteur_worker": 1333,
+ "quota_avant": {
+  "neurones_jour": 2683,
+  "budget_neurones": 9000,
+  "photos_restantes": 38,
+  "remise_a_zero": "00:00 UTC"
+ },
+ "quota_apres": {
+  "neurones_jour": 4016,
+  "budget_neurones": 9000,
+  "photos_restantes": 30,
+  "remise_a_zero": "00:00 UTC"
+ },
+ "champs_justes": "63/64",
+ "ecarts": [
+  "B0083 taux_horaire: lu 12 attendu 12.1"
+ ],
+ "anomalies_plantees": [
+  {
+   "ref": "B0083",
+   "erreur": "hs10",
+   "trouve": true
+  },
+  {
+   "ref": "B0086",
+   "erreur": "sous_smic",
+   "trouve": true
+  }
+ ],
+ "fausses_alertes": [],
+ "duree_s": 89
+}
