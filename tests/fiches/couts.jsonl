@@ -1,0 +1,67 @@
+{"quand":"2026-12-05T08:34:10.994Z","modele":"claude-haiku-4-5-20251001","fichier":"f1-photo.jpg","entree":3588,"sortie":314,"cout_usd":0.00516,"ms":3391}
+{"quand":"2026-12-05T08:34:14.524Z","modele":"claude-haiku-4-5-20251001","fichier":"f2-photo.jpg","entree":3468,"sortie":382,"cout_usd":0.00538,"ms":3529}
+{"quand":"2026-12-05T08:34:17.736Z","modele":"claude-haiku-4-5-20251001","fichier":"f3-photo.jpg","entree":3628,"sortie":342,"cout_usd":0.00534,"ms":3211}
+{"quand":"2026-12-05T08:34:21.440Z","modele":"claude-haiku-4-5-20251001","fichier":"f4-photo.jpg","entree":3708,"sortie":407,"cout_usd":0.00574,"ms":3704}
+{"quand":"2026-12-05T08:34:24.657Z","modele":"claude-haiku-4-5-20251001","fichier":"f5-photo.jpg","entree":3428,"sortie":361,"cout_usd":0.00523,"ms":3217}
+{"quand":"2026-12-05T08:34:28.092Z","modele":"claude-haiku-4-5-20251001","fichier":"f6-photo.jpg","entree":3668,"sortie":362,"cout_usd":0.00548,"ms":3434}
+{"quand":"2026-12-05T08:34:31.044Z","modele":"claude-haiku-4-5-20251001","fichier":"f7-photo.jpg","entree":3388,"sortie":314,"cout_usd":0.00496,"ms":2952}
+{"quand":"2026-12-05T08:34:51.528Z","modele":"claude-haiku-4-5-20251001","fichier":"f1-photo.jpg","entree":3723,"sortie":398,"cout_usd":0.00571,"ms":3699}
+{"quand":"2026-12-05T08:34:55.894Z","modele":"claude-haiku-4-5-20251001","fichier":"f2-photo.jpg","entree":3603,"sortie":479,"cout_usd":0.006,"ms":4366}
+{"quand":"2026-12-05T08:34:59.912Z","modele":"claude-haiku-4-5-20251001","fichier":"f3-photo.jpg","entree":3763,"sortie":440,"cout_usd":0.00596,"ms":4017}
+{"quand":"2026-12-05T08:35:04.648Z","modele":"claude-haiku-4-5-20251001","fichier":"f4-photo.jpg","entree":3843,"sortie":518,"cout_usd":0.00643,"ms":4736}
+{"quand":"2026-12-05T08:35:09.107Z","modele":"claude-haiku-4-5-20251001","fichier":"f5-photo.jpg","entree":3563,"sortie":504,"cout_usd":0.00608,"ms":4459}
+{"quand":"2026-12-05T08:35:13.391Z","modele":"claude-haiku-4-5-20251001","fichier":"f6-photo.jpg","entree":3803,"sortie":460,"cout_usd":0.0061,"ms":4284}
+{"quand":"2026-12-05T08:35:17.313Z","modele":"claude-haiku-4-5-20251001","fichier":"f7-photo.jpg","entree":3523,"sortie":430,"cout_usd":0.00567,"ms":3922}
+{"quand":"2026-12-05T08:35:34.264Z","modele":"claude-haiku-5-5","fichier":"f1-photo.jpg","entree":3744,"sortie":595,"cout_usd":0.00067,"ms":2537}
+{"quand":"2026-12-05T08:35:36.735Z","modele":"claude-haiku-5-5","fichier":"f2-photo.jpg","entree":3624,"sortie":720,"cout_usd":0.00072,"ms":2470}
+{"quand":"2026-12-05T08:35:38.807Z","modele":"claude-haiku-5-5","fichier":"f3-photo.jpg","entree":3784,"sortie":549,"cout_usd":0.00065,"ms":2072}
+{"quand":"2026-12-05T08:35:41.397Z","modele":"claude-haiku-5-5","fichier":"f4-photo.jpg","entree":3864,"sortie":703,"cout_usd":0.00074,"ms":2590}
+{"quand":"2026-12-05T08:35:43.519Z","modele":"claude-haiku-5-5","fichier":"f5-photo.jpg","entree":3584,"sortie":604,"cout_usd":0.00066,"ms":2122}
+{"quand":"2026-12-05T08:35:46.102Z","modele":"claude-haiku-5-5","fichier":"f6-photo.jpg","entree":3824,"sortie":616,"cout_usd":0.00069,"ms":2582}
+{"quand":"2026-12-05T08:35:48.293Z","modele":"claude-haiku-5-5","fichier":"f7-photo.jpg","entree":3544,"sortie":504,"cout_usd":0.00061,"ms":2191}
+{"quand":"2026-12-05T08:36:03.503Z","modele":"claude-haiku-5-5","fichier":"f1-photo.jpg","entree":3166,"sortie":404,"cout_usd":0.00052,"ms":2356}
+{"quand":"2026-12-05T08:36:05.919Z","modele":"claude-haiku-5-5","fichier":"f2-photo.jpg","entree":3046,"sortie":484,"cout_usd":0.00055,"ms":2415}
+{"quand":"2026-12-05T08:36:07.754Z","modele":"claude-haiku-5-5","fichier":"f3-photo.jpg","entree":3206,"sortie":433,"cout_usd":0.00054,"ms":1835}
+{"quand":"2026-12-05T08:36:09.580Z","modele":"claude-haiku-5-5","fichier":"f4-photo.jpg","entree":3286,"sortie":556,"cout_usd":0.00061,"ms":1827}
+{"quand":"2026-12-05T08:36:12.235Z","modele":"claude-haiku-5-5","fichier":"f5-photo.jpg","entree":3006,"sortie":714,"cout_usd":0.00066,"ms":2654}
+{"quand":"2026-12-05T08:36:14.530Z","modele":"claude-haiku-5-5","fichier":"f6-photo.jpg","entree":3246,"sortie":558,"cout_usd":0.0006,"ms":2295}
+{"quand":"2026-12-05T08:36:16.569Z","modele":"claude-haiku-5-5","fichier":"f7-photo.jpg","entree":2966,"sortie":502,"cout_usd":0.00055,"ms":2038}
+{"quand":"2026-12-05T08:36:18.166Z","modele":"claude-haiku-5-5","fichier":"f1-net.png","entree":3414,"sortie":426,"cout_usd":0.00055,"ms":1562}
+{"quand":"2026-12-05T08:36:20.223Z","modele":"claude-haiku-5-5","fichier":"f2-net.png","entree":3326,"sortie":506,"cout_usd":0.00059,"ms":2056}
+{"quand":"2026-12-05T08:36:23.390Z","modele":"claude-haiku-5-5","fichier":"f3-net.png","entree":3502,"sortie":712,"cout_usd":0.00071,"ms":3167}
+{"quand":"2026-12-05T08:36:25.663Z","modele":"claude-haiku-5-5","fichier":"f4-net.png","entree":3590,"sortie":490,"cout_usd":0.0006,"ms":2273}
+{"quand":"2026-12-05T08:36:27.973Z","modele":"claude-haiku-5-5","fichier":"f5-net.png","entree":3282,"sortie":506,"cout_usd":0.00058,"ms":2310}
+{"quand":"2026-12-05T08:36:29.617Z","modele":"claude-haiku-5-5","fichier":"f6-net.png","entree":3546,"sortie":460,"cout_usd":0.00058,"ms":1644}
+{"quand":"2026-12-05T08:36:31.456Z","modele":"claude-haiku-5-5","fichier":"f7-net.png","entree":3194,"sortie":401,"cout_usd":0.00052,"ms":1838}
+{"quand":"2026-12-05T08:36:34.383Z","modele":"claude-haiku-4-5-20251001","fichier":"f1-photo.jpg","entree":3242,"sortie":314,"cout_usd":0.00481,"ms":2893}
+{"quand":"2026-12-05T08:36:37.912Z","modele":"claude-haiku-4-5-20251001","fichier":"f2-photo.jpg","entree":3122,"sortie":382,"cout_usd":0.00503,"ms":3529}
+{"quand":"2026-12-05T08:36:41.023Z","modele":"claude-haiku-4-5-20251001","fichier":"f3-photo.jpg","entree":3282,"sortie":342,"cout_usd":0.00499,"ms":3111}
+{"quand":"2026-12-05T08:36:44.606Z","modele":"claude-haiku-4-5-20251001","fichier":"f4-photo.jpg","entree":3362,"sortie":389,"cout_usd":0.00531,"ms":3582}
+{"quand":"2026-12-05T08:36:47.870Z","modele":"claude-haiku-4-5-20251001","fichier":"f5-photo.jpg","entree":3082,"sortie":361,"cout_usd":0.00489,"ms":3264}
+{"quand":"2026-12-05T08:36:51.193Z","modele":"claude-haiku-4-5-20251001","fichier":"f6-photo.jpg","entree":3322,"sortie":362,"cout_usd":0.00513,"ms":3323}
+{"quand":"2026-12-05T08:36:54.308Z","modele":"claude-haiku-4-5-20251001","fichier":"f7-photo.jpg","entree":3042,"sortie":334,"cout_usd":0.00471,"ms":3115}
+{"quand":"2026-12-05T08:36:57.381Z","modele":"claude-haiku-4-5-20251001","fichier":"f1-net.png","entree":3490,"sortie":314,"cout_usd":0.00506,"ms":2997}
+{"quand":"2026-12-05T08:37:00.885Z","modele":"claude-haiku-4-5-20251001","fichier":"f2-net.png","entree":3402,"sortie":382,"cout_usd":0.00531,"ms":3504}
+{"quand":"2026-12-05T08:37:03.957Z","modele":"claude-haiku-4-5-20251001","fichier":"f3-net.png","entree":3578,"sortie":342,"cout_usd":0.00529,"ms":3071}
+{"quand":"2026-12-05T08:37:07.840Z","modele":"claude-haiku-4-5-20251001","fichier":"f4-net.png","entree":3630,"sortie":426,"cout_usd":0.00576,"ms":3883}
+{"quand":"2026-12-05T08:37:11.097Z","modele":"claude-haiku-4-5-20251001","fichier":"f5-net.png","entree":3358,"sortie":361,"cout_usd":0.00516,"ms":3257}
+{"quand":"2026-12-05T08:37:14.430Z","modele":"claude-haiku-4-5-20251001","fichier":"f6-net.png","entree":3622,"sortie":362,"cout_usd":0.00543,"ms":3332}
+{"quand":"2026-12-05T08:37:17.586Z","modele":"claude-haiku-4-5-20251001","fichier":"f7-net.png","entree":3270,"sortie":334,"cout_usd":0.00494,"ms":3155}
+{"quand":"2026-12-05T08:54:11.663Z","modele":"claude-haiku-5-5","fichier":"f1-photo.jpg (worker local)","entree":3166,"sortie":402,"cout_usd":0.00052,"ms":2428}
+{"quand":"2026-12-05T08:54:14.345Z","modele":"claude-haiku-5-5","fichier":"f2-photo.jpg (worker local)","entree":3046,"sortie":716,"cout_usd":0.00066,"ms":2681}
+{"quand":"2026-12-05T08:54:16.338Z","modele":"claude-haiku-5-5","fichier":"f3-photo.jpg (worker local)","entree":3206,"sortie":433,"cout_usd":0.00054,"ms":1993}
+{"quand":"2026-12-05T08:54:21.682Z","modele":"claude-haiku-5-5","fichier":"f4-photo.jpg (worker local)","entree":3286,"sortie":529,"cout_usd":0.00059,"ms":5344}
+{"quand":"2026-12-05T08:54:21.682Z","modele":"claude-haiku-4-5-20251001","fichier":"f4-photo.jpg (worker local)","entree":3362,"sortie":389,"cout_usd":0.00531,"ms":5344}
+{"quand":"2026-12-05T08:54:23.742Z","modele":"claude-haiku-5-5","fichier":"f5-photo.jpg (worker local)","entree":3006,"sortie":484,"cout_usd":0.00054,"ms":2059}
+{"quand":"2026-12-05T08:54:25.747Z","modele":"claude-haiku-5-5","fichier":"f6-photo.jpg (worker local)","entree":3246,"sortie":458,"cout_usd":0.00055,"ms":2004}
+{"quand":"2026-12-05T08:54:31.407Z","modele":"claude-haiku-5-5","fichier":"f7-photo.jpg (worker local)","entree":2966,"sortie":710,"cout_usd":0.00065,"ms":5659}
+{"quand":"2026-12-05T08:54:31.407Z","modele":"claude-haiku-4-5-20251001","fichier":"f7-photo.jpg (worker local)","entree":3042,"sortie":334,"cout_usd":0.00471,"ms":5659}
+{"quand":"2026-12-05T08:54:43.559Z","modele":"claude-haiku-5-5","fichier":"f1-photo.jpg (worker local)","entree":3166,"sortie":402,"cout_usd":0.00052,"ms":1796}
+{"quand":"2026-12-05T08:54:45.697Z","modele":"claude-haiku-5-5","fichier":"f2-photo.jpg (worker local)","entree":3046,"sortie":479,"cout_usd":0.00054,"ms":2135}
+{"quand":"2026-12-05T08:54:48.287Z","modele":"claude-haiku-5-5","fichier":"f3-photo.jpg (worker local)","entree":3206,"sortie":712,"cout_usd":0.00068,"ms":2588}
+{"quand":"2026-12-05T08:54:53.771Z","modele":"claude-haiku-5-5","fichier":"f4-photo.jpg (worker local)","entree":3286,"sortie":556,"cout_usd":0.00061,"ms":5483}
+{"quand":"2026-12-05T08:54:53.771Z","modele":"claude-haiku-4-5-20251001","fichier":"f4-photo.jpg (worker local)","entree":3362,"sortie":389,"cout_usd":0.00531,"ms":5483}
+{"quand":"2026-12-05T08:54:56.308Z","modele":"claude-haiku-5-5","fichier":"f5-photo.jpg (worker local)","entree":3006,"sortie":484,"cout_usd":0.00054,"ms":2536}
+{"quand":"2026-12-05T08:54:58.971Z","modele":"claude-haiku-5-5","fichier":"f6-photo.jpg (worker local)","entree":3246,"sortie":482,"cout_usd":0.00057,"ms":2661}
+{"quand":"2026-12-05T08:55:03.773Z","modele":"claude-haiku-5-5","fichier":"f7-photo.jpg (worker local)","entree":2966,"sortie":399,"cout_usd":0.0005,"ms":4801}
+{"quand":"2026-12-05T08:55:03.773Z","modele":"claude-haiku-4-5-20251001","fichier":"f7-photo.jpg (worker local)","entree":3042,"sortie":334,"cout_usd":0.00471,"ms":4801}

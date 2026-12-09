@@ -1,0 +1,1013 @@
+[
+ {
+  "id": "f1",
+  "desc": "CDI 35 h au SMIC de décembre 2026, juste",
+  "erreur": null,
+  "entree": {
+   "id": "f1",
+   "style": "classique",
+   "periode": "2026-12",
+   "type": "cdi",
+   "taux": 12.51,
+   "heures_base": 151.67,
+   "mutuelle": 32.5,
+   "pas": 0,
+   "erreur": null,
+   "desc": "CDI 35 h au SMIC de décembre 2026, juste"
+  },
+  "verite": {
+   "mois": 12,
+   "annee": 2026,
+   "heures_base": 151.67,
+   "taux_horaire": 12.51,
+   "salaire_base": 1897.39,
+   "hs25_heures": null,
+   "hs25_montant": null,
+   "hs50_heures": null,
+   "hs50_montant": null,
+   "hc10_heures": null,
+   "hc10_montant": null,
+   "hc25_heures": null,
+   "hc25_montant": null,
+   "primes": null,
+   "absences": null,
+   "indemnite_fin": null,
+   "indemnite_conges": null,
+   "brut": 1897.39,
+   "mutuelle": 32.5,
+   "net_avant_impot": 1469.47,
+   "taux_pas": null,
+   "net_paye": 1469.47,
+   "cadre": false
+  },
+  "bulletin": {
+   "brut": 189739,
+   "net_avant_impot": 146947
+  },
+  "juste": {
+   "brut": 189739
+  },
+  "zones": {
+   "base": [
+    35,
+    340,
+    965,
+    380
+   ],
+   "brut": [
+    35,
+    380,
+    965,
+    420
+   ],
+   "cotisations": [
+    35,
+    420,
+    965,
+    783
+   ],
+   "net_avant_impot": [
+    35,
+    783,
+    965,
+    828
+   ],
+   "pas": [
+    35,
+    828,
+    965,
+    868
+   ],
+   "net_paye": [
+    35,
+    868,
+    965,
+    914
+   ]
+  },
+  "zones_photo": {
+   "base": [
+    85,
+    354,
+    915,
+    391
+   ],
+   "brut": [
+    85,
+    391,
+    915,
+    427
+   ],
+   "cotisations": [
+    85,
+    427,
+    915,
+    758
+   ],
+   "net_avant_impot": [
+    85,
+    758,
+    915,
+    799
+   ],
+   "pas": [
+    85,
+    799,
+    915,
+    835
+   ],
+   "net_paye": [
+    85,
+    835,
+    915,
+    877
+   ]
+  },
+  "rotation": 0.7
+ },
+ {
+  "id": "f2",
+  "desc": "CDI 39 h avec heures sup structurelles et prime, juste",
+  "erreur": null,
+  "entree": {
+   "id": "f2",
+   "style": "clarifie",
+   "periode": "2026-06",
+   "type": "cdi",
+   "taux": 13.2,
+   "heures_base": 151.67,
+   "hs25": 17.33,
+   "primes": 60,
+   "mutuelle": 28.1,
+   "pas": 2.3,
+   "erreur": null,
+   "desc": "CDI 39 h avec heures sup structurelles et prime, juste"
+  },
+  "verite": {
+   "mois": 6,
+   "annee": 2026,
+   "heures_base": 151.67,
+   "taux_horaire": 13.2,
+   "salaire_base": 2002.04,
+   "hs25_heures": 17.33,
+   "hs25_montant": 285.95,
+   "hs50_heures": null,
+   "hs50_montant": null,
+   "hc10_heures": null,
+   "hc10_montant": null,
+   "hc25_heures": null,
+   "hc25_montant": null,
+   "primes": 60,
+   "absences": null,
+   "indemnite_fin": null,
+   "indemnite_conges": null,
+   "brut": 2347.99,
+   "mutuelle": 28.1,
+   "net_avant_impot": 1862.91,
+   "taux_pas": 2.3,
+   "net_paye": 1818.52,
+   "cadre": false
+  },
+  "bulletin": {
+   "brut": 234799,
+   "net_avant_impot": 186291
+  },
+  "juste": {
+   "brut": 234799
+  },
+  "zones": {
+   "base": [
+    35,
+    370,
+    965,
+    413
+   ],
+   "heures_sup": [
+    35,
+    413,
+    965,
+    457
+   ],
+   "primes": [
+    35,
+    457,
+    965,
+    501
+   ],
+   "brut": [
+    35,
+    501,
+    965,
+    545
+   ],
+   "cotisations": [
+    35,
+    545,
+    965,
+    764
+   ],
+   "net_avant_impot": [
+    35,
+    764,
+    965,
+    813
+   ],
+   "pas": [
+    35,
+    813,
+    965,
+    857
+   ],
+   "net_paye": [
+    35,
+    857,
+    965,
+    906
+   ]
+  },
+  "zones_photo": {
+   "base": [
+    85,
+    382,
+    915,
+    421
+   ],
+   "heures_sup": [
+    85,
+    421,
+    915,
+    461
+   ],
+   "primes": [
+    85,
+    461,
+    915,
+    501
+   ],
+   "brut": [
+    85,
+    501,
+    915,
+    541
+   ],
+   "cotisations": [
+    85,
+    541,
+    915,
+    740
+   ],
+   "net_avant_impot": [
+    85,
+    740,
+    915,
+    785
+   ],
+   "pas": [
+    85,
+    785,
+    915,
+    825
+   ],
+   "net_paye": [
+    85,
+    825,
+    915,
+    869
+   ]
+  },
+  "rotation": -1.12
+ },
+ {
+  "id": "f3",
+  "desc": "CDI 35 h : 6 h sup payées +10 % au lieu de +25 %",
+  "erreur": "hs10",
+  "entree": {
+   "id": "f3",
+   "style": "classique",
+   "periode": "2026-10",
+   "type": "cdi",
+   "taux": 14,
+   "heures_base": 151.67,
+   "hs25": 6,
+   "mutuelle": 0,
+   "pas": 4.1,
+   "erreur": "hs10",
+   "desc": "CDI 35 h : 6 h sup payées +10 % au lieu de +25 %"
+  },
+  "verite": {
+   "mois": 10,
+   "annee": 2026,
+   "heures_base": 151.67,
+   "taux_horaire": 14,
+   "salaire_base": 2123.38,
+   "hs25_heures": 6,
+   "hs25_montant": 92.4,
+   "hs50_heures": null,
+   "hs50_montant": null,
+   "hc10_heures": null,
+   "hc10_montant": null,
+   "hc25_heures": null,
+   "hc25_montant": null,
+   "primes": null,
+   "absences": null,
+   "indemnite_fin": null,
+   "indemnite_conges": null,
+   "brut": 2215.78,
+   "mutuelle": null,
+   "net_avant_impot": 1764.44,
+   "taux_pas": 4.1,
+   "net_paye": 1689.51,
+   "cadre": false
+  },
+  "bulletin": {
+   "brut": 221578,
+   "net_avant_impot": 176444
+  },
+  "juste": {
+   "brut": 222838
+  },
+  "zones": {
+   "base": [
+    35,
+    327,
+    965,
+    365
+   ],
+   "heures_sup": [
+    35,
+    365,
+    965,
+    404
+   ],
+   "brut": [
+    35,
+    404,
+    965,
+    443
+   ],
+   "cotisations": [
+    35,
+    443,
+    965,
+    791
+   ],
+   "net_avant_impot": [
+    35,
+    791,
+    965,
+    835
+   ],
+   "pas": [
+    35,
+    835,
+    965,
+    873
+   ],
+   "net_paye": [
+    35,
+    873,
+    965,
+    917
+   ]
+  },
+  "zones_photo": {
+   "base": [
+    85,
+    343,
+    915,
+    377
+   ],
+   "heures_sup": [
+    85,
+    377,
+    915,
+    413
+   ],
+   "brut": [
+    85,
+    413,
+    915,
+    448
+   ],
+   "cotisations": [
+    85,
+    448,
+    915,
+    765
+   ],
+   "net_avant_impot": [
+    85,
+    765,
+    915,
+    805
+   ],
+   "pas": [
+    85,
+    805,
+    915,
+    839
+   ],
+   "net_paye": [
+    85,
+    839,
+    915,
+    879
+   ]
+  },
+  "rotation": 1.18
+ },
+ {
+  "id": "f4",
+  "desc": "Intérim fin de mission avec IFM et ICCP, juste",
+  "erreur": null,
+  "entree": {
+   "id": "f4",
+   "style": "interim",
+   "periode": "2026-03",
+   "type": "interim",
+   "taux": 13,
+   "heures_base": 140,
+   "hs25": 7,
+   "avec_fin": true,
+   "pas": 0,
+   "erreur": null,
+   "desc": "Intérim fin de mission avec IFM et ICCP, juste"
+  },
+  "verite": {
+   "mois": 3,
+   "annee": 2026,
+   "heures_base": 140,
+   "taux_horaire": 13,
+   "salaire_base": 1820,
+   "hs25_heures": 7,
+   "hs25_montant": 113.75,
+   "hs50_heures": null,
+   "hs50_montant": null,
+   "hc10_heures": null,
+   "hc10_montant": null,
+   "hc25_heures": null,
+   "hc25_montant": null,
+   "primes": null,
+   "absences": null,
+   "indemnite_fin": 193.38,
+   "indemnite_conges": 212.71,
+   "brut": 2339.84,
+   "mutuelle": null,
+   "net_avant_impot": 1865.1,
+   "taux_pas": null,
+   "net_paye": 1865.1,
+   "cadre": false
+  },
+  "bulletin": {
+   "brut": 233984,
+   "net_avant_impot": 186510
+  },
+  "juste": {
+   "brut": 233984
+  },
+  "zones": {
+   "base": [
+    35,
+    303,
+    965,
+    339
+   ],
+   "heures_sup": [
+    35,
+    339,
+    965,
+    375
+   ],
+   "indemnite_fin": [
+    35,
+    375,
+    965,
+    411
+   ],
+   "indemnite_conges": [
+    35,
+    411,
+    965,
+    447
+   ],
+   "brut": [
+    35,
+    447,
+    965,
+    483
+   ],
+   "cotisations": [
+    35,
+    483,
+    965,
+    806
+   ],
+   "net_avant_impot": [
+    35,
+    806,
+    965,
+    847
+   ],
+   "pas": [
+    35,
+    847,
+    965,
+    882
+   ],
+   "net_paye": [
+    35,
+    882,
+    965,
+    923
+   ]
+  },
+  "zones_photo": {
+   "base": [
+    85,
+    321,
+    915,
+    354
+   ],
+   "heures_sup": [
+    85,
+    354,
+    915,
+    386
+   ],
+   "indemnite_fin": [
+    85,
+    386,
+    915,
+    419
+   ],
+   "indemnite_conges": [
+    85,
+    419,
+    915,
+    452
+   ],
+   "brut": [
+    85,
+    452,
+    915,
+    485
+   ],
+   "cotisations": [
+    85,
+    485,
+    915,
+    778
+   ],
+   "net_avant_impot": [
+    85,
+    778,
+    915,
+    816
+   ],
+   "pas": [
+    85,
+    816,
+    915,
+    847
+   ],
+   "net_paye": [
+    85,
+    847,
+    915,
+    885
+   ]
+  },
+  "rotation": 1.96
+ },
+ {
+  "id": "f5",
+  "desc": "CDD dernier bulletin : congés payés calculés sans la prime de précarité",
+  "erreur": "iccp_sans_fin",
+  "entree": {
+   "id": "f5",
+   "style": "clarifie",
+   "periode": "2026-09",
+   "type": "cdd",
+   "taux": 12.31,
+   "heures_base": 151.67,
+   "avec_fin": true,
+   "avec_iccp": true,
+   "mutuelle": 20,
+   "pas": 0,
+   "erreur": "iccp_sans_fin",
+   "desc": "CDD dernier bulletin : congés payés calculés sans la prime de précarité"
+  },
+  "verite": {
+   "mois": 9,
+   "annee": 2026,
+   "heures_base": 151.67,
+   "taux_horaire": 12.31,
+   "salaire_base": 1867.06,
+   "hs25_heures": null,
+   "hs25_montant": null,
+   "hs50_heures": null,
+   "hs50_montant": null,
+   "hc10_heures": null,
+   "hc10_montant": null,
+   "hc25_heures": null,
+   "hc25_montant": null,
+   "primes": null,
+   "absences": null,
+   "indemnite_fin": 186.71,
+   "indemnite_conges": 186.71,
+   "brut": 2240.48,
+   "mutuelle": 20,
+   "net_avant_impot": 1753.55,
+   "taux_pas": null,
+   "net_paye": 1753.55,
+   "cadre": false
+  },
+  "bulletin": {
+   "brut": 224048,
+   "net_avant_impot": 175355
+  },
+  "juste": {
+   "brut": 225915
+  },
+  "zones": {
+   "base": [
+    35,
+    386,
+    965,
+    432
+   ],
+   "indemnite_fin": [
+    35,
+    432,
+    965,
+    478
+   ],
+   "indemnite_conges": [
+    35,
+    478,
+    965,
+    524
+   ],
+   "brut": [
+    35,
+    524,
+    965,
+    570
+   ],
+   "cotisations": [
+    35,
+    570,
+    965,
+    753
+   ],
+   "net_avant_impot": [
+    35,
+    753,
+    965,
+    804
+   ],
+   "pas": [
+    35,
+    804,
+    965,
+    850
+   ],
+   "net_paye": [
+    35,
+    850,
+    965,
+    902
+   ]
+  },
+  "zones_photo": {
+   "base": [
+    85,
+    396,
+    915,
+    438
+   ],
+   "indemnite_fin": [
+    85,
+    438,
+    915,
+    480
+   ],
+   "indemnite_conges": [
+    85,
+    480,
+    915,
+    522
+   ],
+   "brut": [
+    85,
+    522,
+    915,
+    564
+   ],
+   "cotisations": [
+    85,
+    564,
+    915,
+    730
+   ],
+   "net_avant_impot": [
+    85,
+    730,
+    915,
+    777
+   ],
+   "pas": [
+    85,
+    777,
+    915,
+    818
+   ],
+   "net_paye": [
+    85,
+    818,
+    915,
+    866
+   ]
+  },
+  "rotation": -0.39
+ },
+ {
+  "id": "f6",
+  "desc": "Temps partiel 24 h payé 12,31 € en décembre 2026 (sous le SMIC 12,51 €)",
+  "erreur": "sous_smic",
+  "entree": {
+   "id": "f6",
+   "style": "classique",
+   "periode": "2026-12",
+   "type": "cdi",
+   "taux": 12.31,
+   "heures_base": 104,
+   "hc10": 8,
+   "mutuelle": 15,
+   "pas": 0,
+   "erreur": "sous_smic",
+   "desc": "Temps partiel 24 h payé 12,31 € en décembre 2026 (sous le SMIC 12,51 €)"
+  },
+  "verite": {
+   "mois": 12,
+   "annee": 2026,
+   "heures_base": 104,
+   "taux_horaire": 12.31,
+   "salaire_base": 1280.24,
+   "hs25_heures": null,
+   "hs25_montant": null,
+   "hs50_heures": null,
+   "hs50_montant": null,
+   "hc10_heures": 8,
+   "hc10_montant": 108.33,
+   "hc25_heures": null,
+   "hc25_montant": null,
+   "primes": null,
+   "absences": null,
+   "indemnite_fin": null,
+   "indemnite_conges": null,
+   "brut": 1388.57,
+   "mutuelle": 15,
+   "net_avant_impot": 1096.45,
+   "taux_pas": null,
+   "net_paye": 1096.45,
+   "cadre": false
+  },
+  "bulletin": {
+   "brut": 138857,
+   "net_avant_impot": 109645
+  },
+  "juste": {
+   "brut": 138857
+  },
+  "zones": {
+   "base": [
+    35,
+    314,
+    965,
+    352
+   ],
+   "heures_comp": [
+    35,
+    352,
+    965,
+    389
+   ],
+   "brut": [
+    35,
+    389,
+    965,
+    426
+   ],
+   "cotisations": [
+    35,
+    426,
+    965,
+    799
+   ],
+   "net_avant_impot": [
+    35,
+    799,
+    965,
+    841
+   ],
+   "pas": [
+    35,
+    841,
+    965,
+    878
+   ],
+   "net_paye": [
+    35,
+    878,
+    965,
+    920
+   ]
+  },
+  "zones_photo": {
+   "base": [
+    85,
+    331,
+    915,
+    365
+   ],
+   "heures_comp": [
+    85,
+    365,
+    915,
+    399
+   ],
+   "brut": [
+    85,
+    399,
+    915,
+    433
+   ],
+   "cotisations": [
+    85,
+    433,
+    915,
+    772
+   ],
+   "net_avant_impot": [
+    85,
+    772,
+    915,
+    810
+   ],
+   "pas": [
+    85,
+    810,
+    915,
+    844
+   ],
+   "net_paye": [
+    85,
+    844,
+    915,
+    882
+   ]
+  },
+  "rotation": -1.41
+ },
+ {
+  "id": "f7",
+  "desc": "Cadre 2025, salaire élevé, juste",
+  "erreur": null,
+  "entree": {
+   "id": "f7",
+   "style": "clarifie",
+   "periode": "2025-11",
+   "type": "cdi",
+   "taux": 34.3,
+   "heures_base": 151.67,
+   "primes": 400,
+   "cadre": true,
+   "mutuelle": 61.2,
+   "pas": 11.5,
+   "erreur": null,
+   "desc": "Cadre 2025, salaire élevé, juste"
+  },
+  "verite": {
+   "mois": 11,
+   "annee": 2025,
+   "heures_base": 151.67,
+   "taux_horaire": 34.3,
+   "salaire_base": 5202.28,
+   "hs25_heures": null,
+   "hs25_montant": null,
+   "hs50_heures": null,
+   "hs50_montant": null,
+   "hc10_heures": null,
+   "hc10_montant": null,
+   "hc25_heures": null,
+   "hc25_montant": null,
+   "primes": 400,
+   "absences": null,
+   "indemnite_fin": null,
+   "indemnite_conges": null,
+   "brut": 5602.28,
+   "mutuelle": 61.2,
+   "net_avant_impot": 4384.32,
+   "taux_pas": 11.5,
+   "net_paye": 3861.77,
+   "cadre": true
+  },
+  "bulletin": {
+   "brut": 560228,
+   "net_avant_impot": 438432
+  },
+  "juste": {
+   "brut": 560228
+  },
+  "zones": {
+   "base": [
+    35,
+    405,
+    965,
+    453
+   ],
+   "primes": [
+    35,
+    453,
+    965,
+    501
+   ],
+   "brut": [
+    35,
+    501,
+    965,
+    549
+   ],
+   "cotisations": [
+    35,
+    549,
+    965,
+    741
+   ],
+   "net_avant_impot": [
+    35,
+    741,
+    965,
+    795
+   ],
+   "pas": [
+    35,
+    795,
+    965,
+    843
+   ],
+   "net_paye": [
+    35,
+    843,
+    965,
+    897
+   ]
+  },
+  "zones_photo": {
+   "base": [
+    85,
+    414,
+    915,
+    457
+   ],
+   "primes": [
+    85,
+    457,
+    915,
+    501
+   ],
+   "brut": [
+    85,
+    501,
+    915,
+    545
+   ],
+   "cotisations": [
+    85,
+    545,
+    915,
+    719
+   ],
+   "net_avant_impot": [
+    85,
+    719,
+    915,
+    769
+   ],
+   "pas": [
+    85,
+    769,
+    915,
+    812
+   ],
+   "net_paye": [
+    85,
+    812,
+    915,
+    861
+   ]
+  },
+  "rotation": -2.37
+ }
+]

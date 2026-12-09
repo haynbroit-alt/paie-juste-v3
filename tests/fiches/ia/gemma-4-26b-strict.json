@@ -1,0 +1,41 @@
+{
+ "modele": "gemma-4-26b-strict",
+ "champs_justes": 142,
+ "champs": 161,
+ "precision": 88.2,
+ "verdicts_justes": "2/7",
+ "fiches_signalees": 2,
+ "illisibles": 0,
+ "neurones_par_photo": 14,
+ "secondes_par_photo": 7.7,
+ "fautes": [
+  "f2.heures_base: attendu 151.67 lu null",
+  "f2.taux_horaire: attendu 13.2 lu null",
+  "f3.heures_base: attendu 151.67 lu null",
+  "f3.taux_horaire: attendu 14 lu null",
+  "f3.hs25_heures: attendu 6 lu null",
+  "f4.hs25_heures: attendu 7 lu null",
+  "f4.hs25_montant: attendu 113.75 lu null",
+  "f4.indemnite_fin: attendu 193.38 lu 212.71",
+  "f4.indemnite_conges: attendu 212.71 lu 2339.84",
+  "f5.heures_base: attendu 151.67 lu null",
+  "f6.heures_base: attendu 104 lu null",
+  "f6.taux_horaire: attendu 12.31 lu null",
+  "f6.salaire_base: attendu 1280.24 lu 1280.25",
+  "f6.hc10_heures: attendu 8 lu 0",
+  "f6.mutuelle: attendu 15 lu 0",
+  "f7.heures_base: attendu 151.67 lu null",
+  "f7.taux_horaire: attendu 34.3 lu null",
+  "f7.mutuelle: attendu 61.2 lu 533.91",
+  "f7.net_avant_impot: attendu 4384.32 lu 5068.37"
+ ],
+ "det": [
+  "f1: verdict vert 0 (vrai vert 0) doutes=[]",
+  "f2: verdict incomplet (vrai vert 0) doutes=[]",
+  "f3: verdict incomplet (vrai orange 1260) doutes=[]",
+  "f4: verdict vert 0 (vrai vert 0) doutes=[lignes_brut]",
+  "f5: verdict incomplet (vrai orange 1867) doutes=[]",
+  "f6: verdict incomplet (vrai rouge 2256) doutes=[]",
+  "f7: verdict incomplet (vrai vert 0) doutes=[net_avant_impot,mutuelle]"
+ ]
+}

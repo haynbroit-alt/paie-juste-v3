@@ -1,0 +1,22 @@
+{
+ "modele": "qwen3.8-27b-p3",
+ "champs_justes": 161,
+ "champs": 161,
+ "precision": 100,
+ "verdicts_justes": "7/7",
+ "fiches_signalees": 0,
+ "verdicts_faux_non_signales": 0,
+ "illisibles": 0,
+ "neurones_par_photo": 151,
+ "secondes_par_photo": 12.1,
+ "fautes": [],
+ "det": [
+  "f1: verdict vert 0 (vrai vert 0) doutes=[]",
+  "f2: verdict vert 0 (vrai vert 0) doutes=[]",
+  "f3: verdict orange 1260 (vrai orange 1260) doutes=[]",
+  "f4: verdict vert 0 (vrai vert 0) doutes=[]",
+  "f5: verdict orange 1867 (vrai orange 1867) doutes=[]",
+  "f6: verdict rouge 2256 (vrai rouge 2256) doutes=[]",
+  "f7: verdict vert 0 (vrai vert 0) doutes=[]"
+ ]
+}

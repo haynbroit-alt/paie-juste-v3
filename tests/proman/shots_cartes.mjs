@@ -1,0 +1,25 @@
+// Capture mobile de « Mes fiches » avec de vraies fiches (hors dépôt). Usage : PROMAN_PDF=… OUT=dossier node tests/proman/shots_cartes.mjs
+import { createRequire } from "module";
+import { startServer } from "../server.mjs";
+const require = createRequire("/home/box/.npm/_npx/9833c18b2d85bc59/node_modules/");
+const { chromium } = require("playwright");
+const PDF = process.env.PROMAN_PDF, OUT = process.env.OUT || "/tmp";
+const srv = process.env.BASE_URL ? null : await startServer(0);
+const BASE = process.env.BASE_URL || "http://127.0.0.1:" + srv.address().port;
+const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
+const errs = []; p.on("pageerror", (e) => errs.push(e.message)); p.on("console", (m) => { if (m.type() === "error") errs.push(m.text()); });
+await p.route(/workers\.dev/, (r) => r.fulfill({ status: 503, body: "{}" }));
+await p.goto(BASE + "/app#fiches", { waitUntil: "networkidle" });
+await p.setInputFiles("#f-lot", PDF);
+await p.waitForSelector(".carte-fiche", { timeout: 60000 });
+const n = await p.locator(".carte-fiche").count();
+const ouverts = await p.locator(".cf-detail[open]").count();
+const loi = await p.locator("#synthese").evaluate((e) => (e.innerText.match(/L\d{4}-\d+|Code du travail|Source officielle|La loi/g) || []).length);
+const textes = await p.locator(".carte-fiche").evaluateAll((els) => els.slice(0, 3).map((e) => e.innerText.split("\n").filter(Boolean).slice(0, 5).join(" | ")));
+await p.locator(".liste-fiches").scrollIntoViewIfNeeded();
+await p.screenshot({ path: OUT + "/cartes-1.png" });
+await p.locator(".carte-fiche").nth(1).scrollIntoViewIfNeeded();
+await p.locator(".carte-fiche .cf-detail > summary").nth(1).click();
+await p.screenshot({ path: OUT + "/cartes-2-detail.png" });
+console.log(JSON.stringify({ cartes: n, detailsOuvertsAuDepart: ouverts, textesDeLoiSurLaPage: loi, erreurs: errs, debut: textes }, null, 1));
+await b.close(); srv?.close();
