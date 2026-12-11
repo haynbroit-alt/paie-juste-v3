@@ -1,0 +1,38 @@
+{
+ "quand": "2026-12-06T13:36:00+01:00",
+ "apres_suppression_comptes_test_connus": true,
+ "comptes": 2,
+ "elements": 6,
+ "sessions": 6,
+ "tentatives": 53,
+ "colonnes_comptes": [
+  "id",
+  "auth_hash",
+  "cree"
+ ],
+ "colonnes_elements": [
+  "compte_id",
+  "cle",
+  "iv",
+  "donnees",
+  "maj"
+ ],
+ "tailles_decodees": [
+  4112,
+  4112,
+  2064,
+  4112,
+  4112,
+  2064
+ ],
+ "multiples_2ko_plus_16": 6,
+ "octets_chiffres": 20576,
+ "entropie_bits_par_octet": 7.9918,
+ "mots_interdits_brut": [],
+ "mots_interdits_decode": [],
+ "coincidences_courtes_brut": {
+  "IFM": 1
+ },
+ "coincidences_courtes_decode": {},
+ "note": "2 comptes restants (6 éléments) sans clé dans nos fichiers d'état : reliquats probables de tests d'aperçu antérieurs. Pas d'effacement global. Chiffré uniquement."
+}
